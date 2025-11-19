@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Support Ticketing UI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Customer Support Ticketing Dashboard</h1>
+  </header>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Filters</h2>
+
+      <form>
+        <label>Status:</label>
+        <select>
+          <option>All</option>
+          <option>Open</option>
+          <option>In Progress</option>
+          <option>Resolved</option>
+          <option>Closed</option>
+        </select>
+
+        <label>Priority:</label>
+        <select>
+          <option>All</option>
+          <option>Low</option>
+          <option>Medium</option>
+          <option>High</option>
+        </select>
+
+        <label>Search Ticket:</label>
+        <input type="text" placeholder="Enter keyword...">
+
+        <button type="button">Apply Filters</button>
+      </form>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <h2>Support Tickets</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Ticket ID</th>
+            <th>Customer</th>
+            <th>Subject</th>
+            <th>Date</th>
+            <th>Priority</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#TCK-1001</td>
+            <td>Jane Doe</td>
+            <td>Unable to log in</td>
+            <td>2025-10-10</td>
+            <td><span class="label high">High</span></td>
+            <td><span class="label open">Open</span></td>
+          </tr>
+          <tr>
+            <td>#TCK-1002</td>
+            <td>John Smith</td>
+            <td>Payment issue</td>
+            <td>2025-10-09</td>
+            <td><span class="label medium">Medium</span></td>
+            <td><span class="label progress">In Progress</span></td>
+          </tr>
+          <tr>
+            <td>#TCK-1003</td>
+            <td>Ada Williams</td>
+            <td>Refund request</td>
+            <td>2025-10-08</td>
+            <td><span class="label low">Low</span></td>
+            <td><span class="label resolved">Resolved</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Conversation Preview -->
+      <section class="conversation-preview">
+        <h3>Conversation Preview</h3>
+        <div class="message customer">
+          <strong>Customer:</strong> Hi, I can’t log in to my account.
+        </div>
+        <div class="message agent">
+          <strong>Support Agent:</strong> Sorry about that! Can you please confirm your email?
+        </div>
+        <div class="message customer">
+          <strong>Customer:</strong> Sure, it’s jane.doe@example.com.
+        </div>
+        <div class="message agent">
+          <strong>Support Agent:</strong> Thank you! Your issue has been fixed. Please try logging in again.
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Customer Support System</p>
+  </footer>
+
+</body>
+</html>
